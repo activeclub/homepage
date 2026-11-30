@@ -286,8 +286,8 @@ importers:
         specifier: 4.6.0
         version: 4.6.0
       simple-icons:
-        specifier: 16.38.1
-        version: 16.38.1
+        specifier: 16.39.0
+        version: 16.39.0
       tailwind-merge:
         specifier: 3.7.1
         version: 3.7.1
@@ -5904,8 +5904,8 @@ packages:
   signal-polyfill@0.2.2:
     resolution: {integrity: sha512-p63Y4Er5/eMQ9RHg0M0Y64NlsQKpiu6MDdhBXpyywRuWiPywhJTpKJ1iB5K2hJEbFZ0BnDS7ZkJ+0AfTuL37Rg==}
 
-  simple-icons@16.38.1:
-    resolution: {integrity: sha512-q4JnGp1cgeASp4jzEsmSh/7BD/e2y7aYO8XST+QBEvOJ5wzZ/9WRmKsI+QUwkfPUSiXC+sfh2+QetD38zl3N0g==}
+  simple-icons@16.39.0:
+    resolution: {integrity: sha512-LHSABBcOUtTnBTclT0cNigYQkcYrJQONMD3E3FTIfkg3i2BOH7y8U8dYJapwxODMLgK5QRNlmKGzLZF1gLE6mQ==}
     engines: {node: '>=0.12.18'}
 
   simple-wcswidth@1.1.2:
@@ -12932,7 +12932,7 @@ snapshots:
 
   signal-polyfill@0.2.2: {}
 
-  simple-icons@16.38.1: {}
+  simple-icons@16.39.0: {}
 
   simple-wcswidth@1.1.2: {}
 
