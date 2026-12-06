@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@base-ui/react": "1.9.0",
-    "@hookform/resolvers": "7.0.10",
+    "@hookform/resolvers": "7.0.12",
     "@mux/mux-player-react": "3.14.1",
     "@next/third-parties": "16.5.0",
     "@portabletext/react": "8.0.2",
