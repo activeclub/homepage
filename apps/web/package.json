@@ -46,7 +46,7 @@
     "valibot": "1.6.0"
   },
   "devDependencies": {
-    "@next/env": "16.5.0",
+    "@next/env": "16.5.1",
     "@repo/typescript-config": "workspace:*",
     "@tailwindcss/postcss": "4.3.5",
     "@tailwindcss/typography": "0.5.20",
