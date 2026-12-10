@@ -37,7 +37,7 @@
     "react-hook-form": "7.93.0",
     "react-player": "3.4.0",
     "sanity": "6.27.0",
-    "sanity-plugin-latex-input": "4.0.0",
+    "sanity-plugin-latex-input": "4.0.1",
     "sanity-plugin-mux-input": "6.0.0",
     "shiki": "4.6.1",
     "simple-icons": "16.40.0",
