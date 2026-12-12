@@ -38,7 +38,7 @@
     "react-player": "3.4.0",
     "sanity": "6.28.2",
     "sanity-plugin-latex-input": "4.0.1",
-    "sanity-plugin-mux-input": "6.0.0",
+    "sanity-plugin-mux-input": "6.0.2",
     "shiki": "4.6.1",
     "simple-icons": "16.40.0",
     "tailwind-merge": "3.7.3",
