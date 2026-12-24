@@ -214,8 +214,8 @@ importers:
         specifier: 16.5.3
         version: 16.5.3(next@16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@portabletext/react':
-        specifier: 8.0.2
-        version: 8.0.2(react@19.3.1)
+        specifier: 8.0.3
+        version: 8.0.3(react@19.3.1)
       '@sanity/asset-utils':
         specifier: 2.3.0
         version: 2.3.0
@@ -2382,8 +2382,8 @@ packages:
     peerDependencies:
       react: ^19
 
-  '@portabletext/react@8.0.2':
-    resolution: {integrity: sha512-D825eu342QAQ379bzUXcSR1XGfwRtORsVZaAA86JCKLlShKjELUedzyd0r2B+FBsD4iJsJELKLwTQFglGdL+tw==}
+  '@portabletext/react@8.0.3':
+    resolution: {integrity: sha512-jbY0YJP32by9iDCCNBMkby4Kitr8NlMpltpGUZDHZyFGJBReGTr7Uthi9nufjKH/G/aXl2j0aa8yF9xxHODkig==}
     engines: {node: '>=22.12'}
     peerDependencies:
       react: ^19
@@ -8631,7 +8631,7 @@ snapshots:
       '@portabletext/types': 4.0.3
       react: 19.3.1
 
-  '@portabletext/react@8.0.2(react@19.3.1)':
+  '@portabletext/react@8.0.3(react@19.3.1)':
     dependencies:
       '@portabletext/toolkit': 6.1.1
       '@portabletext/types': 4.0.3
@@ -12429,7 +12429,7 @@ snapshots:
       '@portabletext/plugin-paste-link': 5.0.31(@portabletext/editor@8.3.0(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)
       '@portabletext/plugin-table': 2.0.31(@portabletext/editor@8.3.0(@types/react@19.3.4)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@portabletext/plugin-typography': 9.0.32(@portabletext/editor@8.3.0(@types/react@19.3.4)(react@19.3.1))(@types/react@19.3.4)(react@19.3.1)
-      '@portabletext/react': 8.0.2(react@19.3.1)
+      '@portabletext/react': 8.0.3(react@19.3.1)
       '@portabletext/sanity-bridge': 5.0.4(@types/react@19.3.4)
       '@portabletext/to-html': 6.0.0
       '@portabletext/toolkit': 6.1.1
